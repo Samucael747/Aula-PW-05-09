@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF5722</color>
+    <color name="white">#17B1C7</color>
+    <color name="campo">#FF9800</color>
+    <color name="fundo">#FF5722</color>
+    <color name="botao">#FFC300</color>
+</resources>
